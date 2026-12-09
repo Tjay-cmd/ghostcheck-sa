@@ -47,7 +47,7 @@
    "location": "Cape Town, Western Cape, ZA",
    "url": "https://jobs.telkom.co.za/job/Cape-Town-Specialist-BDM-West/1441818333/",
    "first_seen": "2026-09-28",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "ats_job_id": "1443590633",
@@ -383,7 +383,7 @@
    "location": "Centurion, Gauteng, ZA",
    "url": "https://jobs.telkom.co.za/openserve/job/Centurion-Specialist-Carrier-Business-Dev-Gaut/1463429433/",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "ats_job_id": "1463444933",
@@ -391,7 +391,7 @@
    "location": "Bloemfontein, Free State, ZA",
    "url": "https://jobs.telkom.co.za/job/Bloemfontein-Tech-Officer-CNFO-Mast-and-Towers-Climber-Free/1463444933/",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "ats_job_id": "1463511433",
@@ -399,7 +399,7 @@
    "location": "Grahamstown, Eastern Cape, ZA",
    "url": "https://jobs.telkom.co.za/openserve/job/Grahamstown-Tech-Officer-CNFO-Mast-and-Towers-Climber-East/1463511433/",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "ats_job_id": "1463537133",
@@ -407,7 +407,7 @@
    "location": "Aliwal North, Eastern Cape, ZA",
    "url": "https://jobs.telkom.co.za/openserve/job/Aliwal-North-Tech-Officer-CNFO-Mast-and-Towers-Climber-East/1463537133/",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "ats_job_id": "1463550833",
@@ -415,7 +415,7 @@
    "location": "Port Elizabeth, Eastern Cape, ZA",
    "url": "https://jobs.telkom.co.za/openserve/job/Port-Elizabeth-Ops-Specialist-Core-Network-Field-Ops-East/1463550833/",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "ats_job_id": "1463584133",
@@ -423,7 +423,7 @@
    "location": "Port Elizabeth, Eastern Cape, ZA",
    "url": "https://jobs.telkom.co.za/openserve/job/Port-Elizabeth-Tech-Officer-Alarm-&-Platform-Support-East/1463584133/",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "ats_job_id": "1464284433",
@@ -431,7 +431,7 @@
    "location": "Uitenhage, Eastern Cape, ZA",
    "url": "https://jobs.telkom.co.za/openserve/job/Uitenhage-Tech-Officer-CNFO-Mast-and-Towers-Climber-East/1464284433/",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "ats_job_id": "1464305733",
@@ -439,7 +439,15 @@
    "location": "Port Elizabeth, Eastern Cape, ZA",
    "url": "https://jobs.telkom.co.za/openserve/job/Port-Elizabeth-Tech-Officer-CNFO-Mast-and-Towers-Climber-East/1464305733/",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
+  },
+  {
+   "ats_job_id": "1464321533",
+   "title": "Tech Officer: CNFO Mast and Towers Climber",
+   "location": "Butterworth, Eastern Cape, ZA",
+   "url": "https://jobs.telkom.co.za/job/Butterworth-Tech-Officer-CNFO-Mast-and-Towers-Climber-East/1464321533/",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
   }
  ]
 }
