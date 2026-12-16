@@ -447,7 +447,7 @@
    "location": "Butterworth, Eastern Cape, ZA",
    "url": "https://jobs.telkom.co.za/job/Butterworth-Tech-Officer-CNFO-Mast-and-Towers-Climber-East/1464321533/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
   },
   {
    "ats_job_id": "1465081133",
@@ -455,7 +455,15 @@
    "location": "Milnerton, Western Cape, ZA",
    "url": "https://jobs.telkom.co.za/job/Milnerton-Ops-Specialist-Unibase-System-Admin-West/1465081133/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
+  },
+  {
+   "ats_job_id": "1466186433",
+   "title": "Ops Specialist: IT API Integration",
+   "location": "Centurion, Gauteng, ZA",
+   "url": "https://jobs.telkom.co.za/job/Centurion-Ops-Specialist-IT-API-Integration-Gaut/1466186433/",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
   }
  ]
 }
